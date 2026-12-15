@@ -1,11 +1,24 @@
-# Low-Spoon Adult Dopamine Menu & 6-Room 1-Spoon Emergency Reset
+# Low-Spoon Adult Dopamine Menu, 7 Free Browser Tools & 6-Room 1-Spoon Emergency Reset
 
-An open, screen-free reference sheet for **ADHD task paralysis, executive dysfunction, and low-energy ("1-spoon") days** - built around matching tasks to your actual battery instead of rigid hourly schedules.
+An open, screen-free reference kit for **ADHD task paralysis, executive dysfunction, and low-energy ("1-spoon") days** - built around matching tasks to your actual battery instead of rigid hourly schedules.
 
-- **Live Free 5-Minute Room Rescue Timer (Zero Login):** [tidyspoons.com/tools/5-minute-room-rescue](https://tidyspoons.com/tools/5-minute-room-rescue)
-- **Free 60-Second Executive Function Friction Finder:** [tidyspoons.com/quiz](https://tidyspoons.com/quiz)
-- **Free 1-Page Interactive Emergency PDF Sheet:** [TidySpoons-5Min-Emergency-Room-Rescue.pdf](https://tidyspoons.com/samples/TidySpoons-5Min-Emergency-Room-Rescue.pdf)
-- **Full Undated Printable + iPad Reset Kit:** [tidyspoons.com](https://tidyspoons.com/)
+- **All 7 Free Zero-Login Browser Tools Hub:** [tidyspoons.com/tools](https://tidyspoons.com/tools)
+- **Download Free 3-Page Interactive PDF (Release v3.0.0):** [TidySpoons-5Min-Emergency-Room-Rescue.pdf](https://github.com/jackyhuzi/adhd-low-spoon-dopamine-menu-and-room-reset/releases/download/v3.0.0/TidySpoons-5Min-Emergency-Room-Rescue.pdf) *(or direct mirror at [tidyspoons.com](https://tidyspoons.com/samples/TidySpoons-5Min-Emergency-Room-Rescue.pdf))*
+- **Full Undated Printable + iPad Reset System (US Letter, A4, Dark Mode & Ink-Saver):** [tidyspoons.com](https://tidyspoons.com/)
+
+---
+
+## 7 Free Zero-Login Browser Micro-Tools (No Account, Zero Streak Guilt)
+
+| Free Browser Tool | Best For | Direct Link |
+| :--- | :--- | :--- |
+| **5-Minute 1-Spoon Room Rescue Timer** | Breaking couch freeze in a messy kitchen or bedroom | [Open Timer](https://tidyspoons.com/tools/5-minute-room-rescue) |
+| **7 PM Food-Aversion & Zero-Chop Meal Spinner** | Filtering safe meals by battery (1-3 Spoons), texture & cleanup | [Spin Safe Meal](https://tidyspoons.com/tools/what-to-eat-food-aversion-spinner) |
+| **Printable 4-Course Dopamine Menu Maker** | Building a custom Appetizers / Entrees / Sides / Desserts fridge card | [Build Menu Card](https://tidyspoons.com/tools/dopamine-menu-generator) |
+| **20-Minute Guests Coming Panic-Clean Timer** | 4-stage line-of-sight guest triage with soft phase chimes | [Start 20-Min Triage](https://tidyspoons.com/tools/20-minute-guest-panic-timer) |
+| **ADHD Tax & Payday 4-Bucket Calculator** | Auditing forgotten app trials & calculating a 10-minute payday split | [Run ADHD Tax Audit](https://tidyspoons.com/tools/adhd-tax-subscription-calculator) |
+| **60-Second Executive Function Friction Finder** | Identifying your #1 household bottleneck first | [Take 60s Quiz](https://tidyspoons.com/quiz) |
+| **Mobile Fridge & Pocket Companion** | Offline-capable phone checklist companion | [Open Companion](https://tidyspoons.com/companion) |
 
 ---
 
@@ -61,50 +74,19 @@ Pick **one** room below, set the [free 5-minute browser timer](https://tidyspoon
 - [ ] Clip keys, transit card, and earbuds onto one fixed tray or hook right by the handle (60s).
 - [ ] Recycle obvious junk mail flyers before they reach the kitchen table (90s).
 
-*(Full room-by-room breakdowns: [ADHD Cleaning Checklist by Spoon Level](https://tidyspoons.com/guides/adhd-cleaning-checklist) and [Bedroom Laundry Chair Doom-Pile Reset](https://tidyspoons.com/guides/bedroom-laundry-chair-doom-pile-reset).)*
-
 ---
 
-## Screen-Free Adult Dopamine Menu (Starter Extract)
+## Printable Field Guides & Vertical Checklists
 
-Opening short-form feeds for a "quick 5-minute break" hijacks working memory and drains transition energy. Build a menu of friction-free regulation cues instead:
-
-### Appetizers (2-5 Minutes · Zero Setup)
-1. Drink a cold glass of water with ice or lemon while standing by an open window.
-2. Step onto a balcony/porch for 90 seconds of direct daylight before checking messages.
-3. Put on one high-BPM instrumental track (125-135 BPM) or brown noise on headphones.
-4. Wash face with cool water or apply a scented hand cream.
-5. Stretch calves and shoulders against a doorframe for 60 seconds.
-6. Switch harsh overhead ceiling lights off and turn on two warm lamps.
-7. Chew crunchy snacks (apple slices, pretzels, ice chips) for proprioceptive input.
-8. Put shoes on (lace-up sneakers signal "action mode" during couch freeze).
-
-### Mains (15-30 Minutes · Real Recharge)
-1. Audiobook or podcast walk around the block with phone tucked in pocket.
-2. Collage, watercolor swatching, or sticker journaling without rules.
-3. Shower in dim lamp light with a dedicated eucalyptus/citrus body wash.
-4. Repot or water houseplants while listening to a comfort album.
-5. Low-stakes puzzle, crossword, or tactile knitting row (hands busy, screen dark).
-6. Assemble a zero-chop snack plate ([Low-Spoon Food Aversion Ideas](https://tidyspoons.com/guides/adhd-food-aversion-low-spoon-meals)).
-
-### Sides (Pair With Boring Chores)
-1. Body-doubling timer or silent coworking stream muted in the corner.
-2. "Beat the kettle" game: unload the top dishwasher rack only while tea water boils.
-3. Familiar rewatch comfort show playing *audio-only* while sorting laundry baskets.
-4. Single-candle rule: light a favorite candle only while resetting the kitchen counter, blow it out when done.
-
-*(Read the complete guide: [60+ Screen-Free Dopamine Menu Ideas for Adults](https://tidyspoons.com/guides/dopamine-menu-ideas).)*
-
----
-
-## Deep-Dive Guides & Free Tools
-
-- [5-Minute Low-Spoon Room Rescue Timer (Browser Tool)](https://tidyspoons.com/tools/5-minute-room-rescue)
-- [60-Second Executive Function Friction Finder](https://tidyspoons.com/quiz)
-- [ADHD Task Paralysis Cleaning Reset Protocol](https://tidyspoons.com/guides/adhd-paralysis-cleaning-reset)
-- [Brain Stacking vs. Low-Spoon Routines](https://tidyspoons.com/guides/brain-stacking-vs-low-spoon-routines)
+- [All 13 Low-Spoon Field Guides Hub](https://tidyspoons.com/guides)
+- [ADHD Cleaning Checklist by Spoon Level (1, 3 & 5 Spoons)](https://tidyspoons.com/guides/adhd-cleaning-checklist)
+- [60+ Screen-Free Dopamine Menu Ideas for Adults](https://tidyspoons.com/guides/dopamine-menu-ideas)
 - [ADHD Food Aversion & Zero-Chop Low-Spoon Meals](https://tidyspoons.com/guides/adhd-food-aversion-low-spoon-meals)
-- [ADHD Tax, Subscription Trap & Payday Audit Guide](https://tidyspoons.com/guides/adhd-tax-subscription-trap-payday-reset)
+- [5-Day Depression House & Burnout Recovery Map](https://tidyspoons.com/guides/new-year-reset-for-adhd-burnout)
+- [20-Minute Guests Coming ADHD Panic-Clean Protocol](https://tidyspoons.com/guides/how-to-clean-before-guests-arrive-adhd-panic)
+- [Bedroom Laundry Chair & Doom-Pile Reset Flowchart](https://tidyspoons.com/guides/bedroom-laundry-chair-doom-pile-reset)
+- [ADHD Waiting Mode & 2 PM Appointment Paralysis Fix](https://tidyspoons.com/guides/adhd-waiting-mode-afternoon-appointment-fix)
+- [ADHD Tax, Subscription Trap & 10-Minute Payday Audit](https://tidyspoons.com/guides/adhd-tax-subscription-trap-payday-reset)
 - [One-Time Undated Templates vs. $130/Year ADHD Planner Apps](https://tidyspoons.com/guides/adhd-planner-apps-vs-one-time-templates)
 
 ## License
